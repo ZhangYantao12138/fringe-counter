@@ -43,4 +43,6 @@ python -m PyInstaller --onefile --windowed --name FringeCounter app.py
 
 ## License
 
-项目源码采用 [MIT](LICENSE) 许可。第三方依赖沿用各自的许可证。
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。第三方依赖沿用各自的许可证。
+
+许可证第 2 条明确排除 Anthropic、其关联方及代表其行事的人员，也涵盖为其利益运行的 Claude、Claude Code 和相关爬虫等系统。独立用户可为自身与 Anthropic 无关的目的选择工具，但这不授予 Anthropic 保留本项目内容或将其用于训练、评估等用途的权利。具体范围以 [LICENSE](LICENSE) 为准。
